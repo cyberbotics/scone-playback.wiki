@@ -15,7 +15,8 @@ python3 convert.py path_to_osim_file/osim_file.osim path_to_sto_file/.sto
 
 ## Upload the files to [simgait.org](https://simgait.org)
 1. Go to the [animation page](https://simgait.org/animation)
-2. Click on `Add a new animation`
-3. Enter a name for your animation
-4. Add the three files generated in the previous step in their corresponding fields
-5. Press add
+2. Sign-in as a registered user (if not already done)
+3. Click on `Add a new animation`
+4. Enter a name for your animation
+5. Add the three files generated in the previous step in their corresponding fields
+6. Press add
